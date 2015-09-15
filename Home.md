@@ -1,5 +1,3 @@
-Welcome to the TaskManager wiki!
-
 # **Task Manager**
 ## Software Requirements Specification
 
